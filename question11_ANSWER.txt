@@ -1,0 +1,37 @@
+LAB 3
+
+11.	What happens to the metrics after changing the input attribute to some other attribute in the dataset? Does it improve the prediction or not? Discuss the results obtained.
+ 
+When changing the input attribute from BMI (3rd feature) to other attributes in the dataset, such as the 4th and 5th features (which might represent HDL and cholesterol-related variables), several key metrics of the model will be affected, including the coefficients, mean squared error (MSE), and the coefficient of determination (R²). Here’s what typically happens and how to interpret the results:
+
+ 1. Coefficients:
+•	The coefficient indicates the strength and direction of the relationship between the input feature and the target variable (disease progression). 
+•	If the coefficient changes significantly when you switch the input attribute, it means that the new feature has a different relationship with the target compared to BMI.
+•	A larger coefficient value suggests a stronger impact of that feature on the target.
+
+ 2. Mean Squared Error (MSE):
+•	MSE measures the average of the squares of the errors between the actual and predicted values. A lower MSE indicates better prediction performance.
+•	If MSE decreases after changing the input attribute, it suggests that the new feature provides better predictive power for the target variable.
+•	Conversely, if MSE increases, the new attribute is less effective in predicting the target.
+
+ 3. Coefficient of Determination (R²):
+•	R² indicates how well the input feature(s) explain the variability of the target variable. R² values range from 0 to 1, with 1 indicating perfect prediction.
+•	An increase in R² after switching the input attribute suggests that the new feature provides a better fit to the data and explains more of the variability in the target.
+•	A decrease in R² indicates that the new feature is less explanatory, leading to poorer model performance.
+
+ Discussion of the Results:
+
+•	When switching from BMI (3rd feature) to the 4th or 5th features:
+•	If the MSE decreases and R² increases, the new feature (e.g., HDL or cholesterol-related) is likely more strongly associated with the progression of diabetes in this dataset. This would suggest that these features provide better predictive power than BMI.
+•	If the MSE increases and R² decreases, it indicates that the new feature is less predictive of the disease progression compared to BMI. This might happen if the new attribute has a weaker or less direct relationship with the target variable.
+•	No significant change: 
+•	If the MSE and R² remain relatively unchanged, it could suggest that the new attribute has a similar predictive power to BMI, and both features are similarly related to the target.
+
+ So I came to this Conclusion:
+The effectiveness of the prediction will depend on the inherent relationship between the input feature and the target variable. If the new input attribute is more closely related to the target variable (e.g., if HDL or cholesterol levels are more directly linked to diabetes progression in this dataset), the model's performance metrics (MSE and R²) will improve. If not, the metrics will worsen or remain the same. The results obtained after changing the input attribute thus reflect how strongly the chosen feature correlates with the outcome you're trying to predict.
+Understanding these metrics and their changes is crucial in feature selection, guiding you towards the most relevant variables that enhance the predictive accuracy of your model.
+
+Author- A.Kulesh.B.M.Abhayasundara
+MSID- MS23006584
+Subject- Machine Learning
+July 2024, Year 2 Second Semester 
